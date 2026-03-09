@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrniDrive — Le premier copilote IA conçu pour vous garder en vie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-orni">Orni</span><span class="logo-drive">Drive</span>
+      </a>
+      <div class="nav-links">
+        <a href="#pillar-guardian">Sécurité</a>
+        <a href="#pillar-coach">Coaching</a>
+        <a href="#pillar-carhub">Véhicule</a>
+        <a href="#ai-engine">Technologie</a>
+      </div>
+      <a href="#cta" class="btn btn-primary">Découvrir l'app</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       01 — HERO
+  ══════════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-inner container">
+
+      <div class="hero-text">
+        <p class="eyebrow">Par Ornikar · Copilote IA de conduite</p>
+        <h1 class="hero-title">
+          ORNIDRIVE<br /><em class="hero-accent">Le copilote IA conçu pour<br />garder les conducteurs en vie.</em>
+        </h1>
+        <p class="hero-subtitle">
+          Un copilote intelligent qui veille sur vous et vos proches, vous aide à devenir un meilleur conducteur, et prend soin de votre véhicule.
+        </p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-primary btn-large">Découvrir OrniDrive</a>
+          <a href="#journey" class="btn btn-ghost btn-large">
+            Voir comment ça marche
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">4.8<span class="hero-stat-star">★</span></span>
+            <span class="hero-stat-label">Note App Store</span>
+          </div>
+          <div class="hero-stat-sep"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">150k+</span>
+            <span class="hero-stat-label">Conducteurs actifs</span>
+          </div>
+          <div class="hero-stat-sep"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">Gratuit</span>
+            <span class="hero-stat-label">Sans engagement</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone-wrap">
+          <div class="phone-badge phone-badge--top">
+            <span>🛡️</span>
+            <span>Protection active</span>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="ps-statusbar"><span>09:41</span><span>●●●</span></div>
+              <div class="ps-greeting">
+                <div>
+                  <div class="ps-greeting-text">Bonjour, Thomas 👋</div>
+                  <div class="ps-greeting-sub">Lundi 9 mars · Paris</div>
+                </div>
+              </div>
+              <div class="ps-score-card">
+                <div class="ps-score-card-label">Score de conduite</div>
+                <div class="ps-score-row">
+                  <div class="ps-ring">
+                    <svg viewBox="0 0 72 72" width="72" height="72">
+                      <circle cx="36" cy="36" r="28" fill="none" stroke="#eae3d6" stroke-width="6"/>
+                      <circle cx="36" cy="36" r="28" fill="none" stroke="#563b56" stroke-width="6"
+                        stroke-dasharray="125 176" stroke-linecap="round" transform="rotate(-90 36 36)"/>
+                    </svg>
+                    <span class="ps-ring-num">84</span>
+                  </div>
+                  <div class="ps-score-meta">
+                    <div class="ps-grade">Excellent</div>
+                    <div class="ps-trend">↑ +3 pts ce mois</div>
+                    <div class="ps-percentile">Top 15% conducteurs</div>
+                  </div>
+                </div>
+              </div>
+              <div class="ps-items">
+                <div class="ps-item">
+                  <span class="ps-dot ps-dot--green"></span>
+                  <div class="ps-item-body">
+                    <div class="ps-item-title">Marie est arrivée</div>
+                    <div class="ps-item-sub">Trajet · 18 min · il y a 4 min</div>
+                  </div>
+                  <span class="ps-badge ps-badge--green">✓</span>
+                </div>
+                <div class="ps-item">
+                  <span class="ps-dot ps-dot--purple"></span>
+                  <div class="ps-item-body">
+                    <div class="ps-item-title">Conseil Coach IA</div>
+                    <div class="ps-item-sub">Freinage · nouveau retour disponible</div>
+                  </div>
+                  <span class="ps-badge">→</span>
+                </div>
+                <div class="ps-item">
+                  <span class="ps-dot ps-dot--orange"></span>
+                  <div class="ps-item-body">
+                    <div class="ps-item-title">Révision recommandée</div>
+                    <div class="ps-item-sub">Dans 1 200 km</div>
+                  </div>
+                  <span class="ps-badge ps-badge--orange">!</span>
+                </div>
+              </div>
+              <div class="ps-tabs">
+                <div class="ps-tab ps-tab--active"><div>🏠</div><div>Accueil</div></div>
+                <div class="ps-tab"><div>🛡️</div><div>Famille</div></div>
+                <div class="ps-tab"><div>🎯</div><div>Coach</div></div>
+                <div class="ps-tab"><div>🔧</div><div>Véhicule</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="phone-badge phone-badge--bottom">
+            <span>⚡</span>
+            <span>IA propriétaire Ornikar</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       02 — PROBLÈME
+  ══════════════════════════════════════ -->
+  <section id="problem" class="problem">
+    <div class="container">
+      <p class="eyebrow eyebrow--light">Le problème que personne ne veut voir</p>
+      <h2 class="problem-title">La route tue. Et tout le monde<br />optimise le mauvais indicateur.</h2>
+      <div class="problem-stats">
+        <div class="prob-stat" data-animate>
+          <div class="prob-num">1,2M</div>
+          <div class="prob-label">de morts sur la route chaque année dans le monde</div>
+        </div>
+        <div class="prob-stat" data-animate>
+          <div class="prob-num">90%</div>
+          <div class="prob-label">des accidents causés par un comportement humain</div>
+        </div>
+        <div class="prob-stat" data-animate>
+          <div class="prob-num">0</div>
+          <div class="prob-label">application qui optimise vraiment votre sécurité au volant</div>
+        </div>
+      </div>
+      <div class="problem-cards">
+        <div class="prob-card" data-animate>
+          <div class="prob-card-icon">🗺️</div>
+          <div class="prob-card-name">Les GPS</div>
+          <div class="prob-card-desc">optimisent votre <strong>temps</strong></div>
+        </div>
+        <div class="prob-card" data-animate>
+          <div class="prob-card-icon">💸</div>
+          <div class="prob-card-name">Les apps auto</div>
+          <div class="prob-card-desc">optimisent vos <strong>coûts</strong></div>
+        </div>
+        <div class="prob-card" data-animate>
+          <div class="prob-card-icon">📊</div>
+          <div class="prob-card-name">Les assurances</div>
+          <div class="prob-card-desc">optimisent leurs <strong>primes</strong></div>
+        </div>
+        <div class="prob-card prob-card--highlight" data-animate>
+          <div class="prob-card-icon">🛡️</div>
+          <div class="prob-card-name">OrniDrive</div>
+          <div class="prob-card-desc">optimise votre <strong>sécurité</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       03 — CATÉGORIE / 3 PILIERS
+  ══════════════════════════════════════ -->
+  <section id="category" class="category">
+    <div class="container">
+      <div class="category-inner">
+        <div class="category-text" data-animate>
+          <p class="eyebrow">La catégorie</p>
+          <h2 class="section-title">OrniDrive n'est pas<br />une app de conduite.</h2>
+          <p class="section-body">
+            Ce n'est pas un simple scoring. Pas une app familiale. Pas un outil d'entretien.<br /><br />
+            C'est un <strong>copilote IA</strong> qui agit sur les trois dimensions essentielles de la vie d'un conducteur.
+          </p>
+        </div>
+        <div class="category-pillars">
+          <div class="cat-pillar" data-animate>
+            <span class="cat-pillar-num">01</span>
+            <span class="cat-pillar-icon">🛡️</span>
+            <div class="cat-pillar-title">L'ange gardien</div>
+            <div class="cat-pillar-desc">Votre sécurité et celle de vos proches</div>
+          </div>
+          <div class="cat-pillar" data-animate>
+            <span class="cat-pillar-num">02</span>
+            <span class="cat-pillar-icon">🎯</span>
+            <div class="cat-pillar-title">Le coach</div>
+            <div class="cat-pillar-desc">Votre progression comme conducteur</div>
+          </div>
+          <div class="cat-pillar" data-animate>
+            <span class="cat-pillar-num">03</span>
+            <span class="cat-pillar-icon">🔧</span>
+            <div class="cat-pillar-title">Le car hub</div>
+            <div class="cat-pillar-desc">La gestion intelligente de votre véhicule</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       04 — PILIER 1 : L'ANGE GARDIEN
+  ══════════════════════════════════════ -->
+  <section id="pillar-guardian" class="pillar pillar--beige">
+    <div class="container">
+      <div class="pillar-inner">
+        <div class="pillar-content" data-animate>
+          <div class="pillar-eyebrow">
+            <span class="pillar-num-badge">01</span>
+            <span class="feat-tag">L'ange gardien</span>
+          </div>
+          <h2 class="pillar-title">On veille sur vous<br />et vos proches.</h2>
+          <p class="pillar-desc">Rassurez les personnes qui comptent pour vous. OrniDrive surveille chaque trajet en silence, et agit automatiquement quand ça compte vraiment.</p>
+          <ul class="pillar-features">
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Crash detection automatique</strong>
+                <span>Alerte instantanée aux proches et appel des secours en cas d'accident</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Cercle familial privé</strong>
+                <span>Partagez votre position uniquement avec les personnes de confiance</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Notifications d'arrivée & départ</strong>
+                <span>Soyez averti dès qu'un proche arrive à destination</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Supervision jeune conducteur</strong>
+                <span>Accompagnez vos enfants en douceur, sans surveillance intrusive</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Privacy by design</strong>
+                <span>Suivi uniquement en contexte de conduite. Données jamais revendues.</span>
+              </div>
+            </li>
+          </ul>
+          <p class="pillar-quote">"Rassurez les personnes qui comptent pour vous."</p>
+        </div>
+        <div class="pillar-visual" data-animate>
+          <div class="mockup-card">
+            <div class="mockup-card-header">
+              <span class="mockup-card-title">Famille</span>
+              <span class="mockup-card-sub">3 membres · Tous en sécurité</span>
+            </div>
+            <div class="guardian-map">
+              <div class="map-grid"></div>
+              <div class="map-route-line"></div>
+              <div class="map-pin map-pin--1">
+                <div class="map-pin-dot map-pin-dot--purple">M</div>
+                <div class="map-pin-label">Marie</div>
+              </div>
+              <div class="map-pin map-pin--2">
+                <div class="map-pin-dot map-pin-dot--teal">L</div>
+                <div class="map-pin-label">Lucas</div>
+              </div>
+            </div>
+            <div class="member-list">
+              <div class="member-row">
+                <div class="member-avatar">M</div>
+                <div class="member-info">
+                  <div class="member-name">Marie</div>
+                  <div class="member-status member-status--ok">Arrivée chez elle · il y a 6 min ✓</div>
+                </div>
+                <div class="member-ping member-ping--green"></div>
+              </div>
+              <div class="member-row">
+                <div class="member-avatar member-avatar--b">L</div>
+                <div class="member-info">
+                  <div class="member-name">Lucas</div>
+                  <div class="member-status member-status--driving">En route · 8 min · 4,2 km</div>
+                </div>
+                <div class="member-ping member-ping--pulse"></div>
+              </div>
+              <div class="member-row">
+                <div class="member-avatar member-avatar--c">P</div>
+                <div class="member-info">
+                  <div class="member-name">Papa</div>
+                  <div class="member-status member-status--ok">À la maison ✓</div>
+                </div>
+                <div class="member-ping member-ping--green"></div>
+              </div>
+            </div>
+            <div class="mockup-alert mockup-alert--safe">
+              <span>🛡️</span>
+              <span>Protection active · Aucun incident détecté</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       05 — PILIER 2 : LE COACH
+  ══════════════════════════════════════ -->
+  <section id="pillar-coach" class="pillar pillar--white">
+    <div class="container">
+      <div class="pillar-inner pillar-inner--reverse">
+        <div class="pillar-visual" data-animate>
+          <div class="mockup-card">
+            <div class="mockup-card-header">
+              <span class="mockup-card-title">Coach IA</span>
+              <span class="mockup-card-sub">Dernier trajet · Lun. 9 mars</span>
+            </div>
+            <div class="coach-score">
+              <div class="coach-ring">
+                <svg viewBox="0 0 100 100" width="100" height="100">
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#eae3d6" stroke-width="8"/>
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#563b56" stroke-width="8"
+                    stroke-dasharray="200 251" stroke-linecap="round" transform="rotate(-90 50 50)"/>
+                </svg>
+                <div class="coach-ring-inner">
+                  <span class="coach-ring-num">88</span>
+                  <span class="coach-ring-label">/100</span>
+                </div>
+              </div>
+              <div class="coach-score-meta">
+                <div class="coach-grade">Très bien</div>
+                <div class="coach-delta">↑ +4 pts vs moyenne</div>
+                <div class="coach-info">22,3 km · 34 min</div>
+              </div>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span class="skill-name">Vitesse</span>
+                <div class="skill-track"><div class="skill-fill skill-fill--good" style="width:92%"></div></div>
+                <span class="skill-score skill-score--good">92</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Freinage</span>
+                <div class="skill-track"><div class="skill-fill skill-fill--warn" style="width:71%"></div></div>
+                <span class="skill-score skill-score--warn">71</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Accélération</span>
+                <div class="skill-track"><div class="skill-fill skill-fill--good" style="width:87%"></div></div>
+                <span class="skill-score skill-score--good">87</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Anticipation</span>
+                <div class="skill-track"><div class="skill-fill skill-fill--good" style="width:84%"></div></div>
+                <span class="skill-score skill-score--good">84</span>
+              </div>
+            </div>
+            <div class="coach-tip">
+              <span>💡</span>
+              <div>
+                <strong>Conseil IA</strong>
+                <span>Votre freinage s'améliore. Anticipez davantage les zones de ralentissement pour progresser encore.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pillar-content" data-animate>
+          <div class="pillar-eyebrow">
+            <span class="pillar-num-badge">02</span>
+            <span class="feat-tag">Le coach de conduite</span>
+          </div>
+          <h2 class="pillar-title">Devenez un meilleur<br />conducteur.</h2>
+          <p class="pillar-desc">Votre conduite n'est pas jugée. Elle est coachée. OrniDrive transforme chaque trajet en une opportunité d'apprendre quelque chose de concret et d'utile.</p>
+          <ul class="pillar-features">
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Score de conduite sur 100</strong>
+                <span>Analyse de 4 compétences clés : vitesse, freinage, accélération, anticipation</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Coaching personnalisé après chaque trajet</strong>
+                <span>Feedback compréhensible, pas des chiffres bruts sans contexte</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Progression visible dans le temps</strong>
+                <span>Visualisez vos progrès semaine après semaine, compétence par compétence</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Défis, niveaux & classements</strong>
+                <span>Gamification intelligente pour rester engagé dans sa progression</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Prévention active</strong>
+                <span>Détection des comportements à risque avant qu'ils causent un accident</span>
+              </div>
+            </li>
+          </ul>
+          <p class="pillar-quote">"Votre conduite n'est pas jugée. Elle est coachée."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       06 — PILIER 3 : LE CAR HUB
+  ══════════════════════════════════════ -->
+  <section id="pillar-carhub" class="pillar pillar--beige">
+    <div class="container">
+      <div class="pillar-inner">
+        <div class="pillar-content" data-animate>
+          <div class="pillar-eyebrow">
+            <span class="pillar-num-badge">03</span>
+            <span class="feat-tag">Le car hub</span>
+          </div>
+          <h2 class="pillar-title">On prend soin<br />de votre véhicule.</h2>
+          <p class="pillar-desc">Toute votre vie d'automobiliste, réunie au même endroit. Plus besoin de chercher, d'oublier, de paniquer face à un voyant allumé.</p>
+          <ul class="pillar-features">
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Carnet d'entretien digital</strong>
+                <span>Rappels de révision, contrôle technique, rappels constructeurs</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Explication des voyants</strong>
+                <span>Comprenez instantanément ce que dit votre tableau de bord</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Stations essence les moins chères</strong>
+                <span>Fuel finder intelligent, géolocalisé en temps réel autour de vous</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Estimation des coûts de réparation</strong>
+                <span>Anticipez les dépenses avant de passer chez le garagiste</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-check">✓</span>
+              <div>
+                <strong>Boîte à gants digitale</strong>
+                <span>Tous vos documents véhicule, accessibles en 2 secondes</span>
+              </div>
+            </li>
+          </ul>
+          <p class="pillar-quote">"Toute votre vie d'automobiliste, réunie au même endroit."</p>
+        </div>
+        <div class="pillar-visual" data-animate>
+          <div class="mockup-card">
+            <div class="mockup-card-header">
+              <span class="mockup-card-title">Mon véhicule</span>
+              <span class="mockup-card-sub">Peugeot 308 · 2021</span>
+            </div>
+            <div class="carhub-health">
+              <div class="carhub-health-label">
+                <span>État général</span>
+                <span class="carhub-health-score">82/100</span>
+              </div>
+              <div class="carhub-health-track">
+                <div class="carhub-health-fill" style="width:82%"></div>
+              </div>
+            </div>
+            <div class="carhub-reminders">
+              <div class="reminder-row reminder-row--warn">
+                <span class="reminder-icon">🔧</span>
+                <div class="reminder-info">
+                  <div class="reminder-title">Révision vidange</div>
+                  <div class="reminder-sub">Dans 1 200 km</div>
+                </div>
+                <span class="reminder-badge reminder-badge--warn">Bientôt</span>
+              </div>
+              <div class="reminder-row">
+                <span class="reminder-icon">🔍</span>
+                <div class="reminder-info">
+                  <div class="reminder-title">Contrôle technique</div>
+                  <div class="reminder-sub">Octobre 2026</div>
+                </div>
+                <span class="reminder-badge reminder-badge--ok">OK</span>
+              </div>
+              <div class="reminder-row">
+                <span class="reminder-icon">🛞</span>
+                <div class="reminder-info">
+                  <div class="reminder-title">Pneumatiques</div>
+                  <div class="reminder-sub">Usure normale</div>
+                </div>
+                <span class="reminder-badge reminder-badge--ok">OK</span>
+              </div>
+            </div>
+            <div class="carhub-fuel">
+              <span>⛽</span>
+              <div>
+                <strong>Station la moins chère</strong>
+                <span>Total · 1,62 €/L · à 1,2 km</span>
+              </div>
+              <span class="carhub-fuel-arrow">→</span>
+            </div>
+            <div class="carhub-docs">
+              <span class="chip">📄 Carte grise</span>
+              <span class="chip">🏦 Assurance</span>
+              <span class="chip">🔑 Permis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       07 — MOTEUR IA
+  ══════════════════════════════════════ -->
+  <section id="ai-engine" class="ai-engine">
+    <div class="container">
+      <div class="ai-header" data-animate>
+        <p class="eyebrow eyebrow--light">Technologie</p>
+        <h2 class="ai-title">Un moteur IA au cœur<br />des 3 piliers.</h2>
+        <p class="ai-subtitle">
+          OrniDrive s'appuie sur le premier modèle IA entraîné sur un ensemble de données pédagogiques et comportementales issu de la plus grande auto-école du monde.
+        </p>
+      </div>
+      <div class="ai-steps">
+        <div class="ai-step" data-animate>
+          <div class="ai-step-num">01</div>
+          <div class="ai-step-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="ai-step-title">Comprendre</h3>
+          <p class="ai-step-desc">Le contexte de conduite, le comportement, la route, le profil du conducteur. Chaque trajet génère des milliers de points de données analysés en temps réel.</p>
+          <div class="ai-step-chips">
+            <span>GPS</span><span>Accéléromètre</span><span>Gyroscope</span><span>Historique</span>
+          </div>
+        </div>
+        <div class="ai-step-arrow">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="ai-step" data-animate>
+          <div class="ai-step-num">02</div>
+          <div class="ai-step-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="ai-step-title">Décider</h3>
+          <p class="ai-step-desc">Identifier les risques, les opportunités de progression, les alertes à déclencher. Le modèle compare avec les données de millions de conducteurs Ornikar.</p>
+          <div class="ai-step-chips">
+            <span>Modèle pédagogique</span><span>Détection risques</span><span>Personnalisation</span>
+          </div>
+        </div>
+        <div class="ai-step-arrow">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="ai-step" data-animate>
+          <div class="ai-step-num">03</div>
+          <div class="ai-step-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="ai-step-title">Interagir</h3>
+          <p class="ai-step-desc">Donner le bon feedback, au bon moment, au bon conducteur. Un coaching utile, une alerte pertinente, un conseil qui change vraiment les comportements.</p>
+          <div class="ai-step-chips">
+            <span>Feedback adaptatif</span><span>Alertes ciblées</span><span>Coaching continu</span>
+          </div>
+        </div>
+      </div>
+      <div class="ai-trust" data-animate>
+        <div class="ai-trust-item">
+          <div class="ai-trust-num">15M+</div>
+          <div class="ai-trust-label">heures de conduite analysées</div>
+        </div>
+        <div class="ai-trust-sep"></div>
+        <div class="ai-trust-item">
+          <div class="ai-trust-num">4M+</div>
+          <div class="ai-trust-label">conducteurs formés par Ornikar</div>
+        </div>
+        <div class="ai-trust-sep"></div>
+        <div class="ai-trust-item">
+          <div class="ai-trust-num">10 ans</div>
+          <div class="ai-trust-label">de données pédagogiques exclusives</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       08 — AVANT / PENDANT / APRÈS
+  ══════════════════════════════════════ -->
+  <section id="journey" class="journey">
+    <div class="container">
+      <p class="eyebrow">L'expérience</p>
+      <h2 class="section-title" data-animate>OrniDrive vous accompagne<br />à chaque instant du trajet.</h2>
+      <div class="journey-steps">
+        <div class="journey-card" data-animate>
+          <div class="journey-tag">Avant</div>
+          <h3 class="journey-card-title">Préparez<br />votre trajet</h3>
+          <p class="journey-card-desc">OrniDrive anticipe pour vous. Votre famille est notifiée, votre véhicule est vérifié, le contexte est analysé.</p>
+          <ul class="journey-list">
+            <li>Notification automatique aux proches</li>
+            <li>Vérification état du véhicule</li>
+            <li>Analyse des conditions de conduite</li>
+            <li>Objectifs de progression activés</li>
+          </ul>
+        </div>
+        <div class="journey-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="journey-card journey-card--featured" data-animate>
+          <div class="journey-tag journey-tag--inverted">Pendant</div>
+          <h3 class="journey-card-title">Conduisez<br />protégé</h3>
+          <p class="journey-card-desc">En silence mais actif. OrniDrive surveille, détecte, observe. Sans jamais vous distraire au volant.</p>
+          <ul class="journey-list journey-list--light">
+            <li>Crash detection active</li>
+            <li>Analyse comportementale temps réel</li>
+            <li>Partage de position avec la famille</li>
+            <li>Alerte urgences si incident</li>
+          </ul>
+        </div>
+        <div class="journey-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="journey-card" data-animate>
+          <div class="journey-tag">Après</div>
+          <h3 class="journey-card-title">Progressez<br />à chaque trajet</h3>
+          <p class="journey-card-desc">Score, analyse, coaching. Chaque trajet devient une leçon utile pour devenir un meilleur conducteur.</p>
+          <ul class="journey-list">
+            <li>Score détaillé par compétence</li>
+            <li>Feedback IA personnalisé</li>
+            <li>Notification d'arrivée à la famille</li>
+            <li>Recommandations concrètes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       09 — POURQUOI ORNIDRIVE PEUT EXISTER
+  ══════════════════════════════════════ -->
+  <section id="credibility" class="credibility">
+    <div class="container">
+      <p class="eyebrow">Notre avantage</p>
+      <h2 class="section-title" data-animate>Pourquoi OrniDrive<br />peut exister.</h2>
+      <p class="cred-intro" data-animate>OrniDrive n'est pas une startup qui découvre la conduite. C'est Ornikar — la plus grande auto-école du monde — qui construit le produit qu'elle était la seule à pouvoir créer.</p>
+      <div class="cred-grid">
+        <div class="cred-card" data-animate>
+          <div class="cred-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <h3>ADN pédagogique</h3>
+          <p>Ornikar a formé plus de 4 millions de conducteurs. Cette expertise pédagogique unique est au cœur de chaque feedback OrniDrive, là où les autres apps donnent juste des chiffres.</p>
+        </div>
+        <div class="cred-card" data-animate>
+          <div class="cred-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+            </svg>
+          </div>
+          <h3>Données exclusives</h3>
+          <p>15 millions d'heures de conduite analysées. Des données comportementales et pédagogiques que personne d'autre ne possède — et que personne d'autre ne peut reproduire.</p>
+        </div>
+        <div class="cred-card" data-animate>
+          <div class="cred-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>Vision safety-first</h3>
+          <p>Ornikar a toujours mis la sécurité au centre de sa mission. OrniDrive est la prolongation naturelle : former de meilleurs conducteurs, tout au long de leur vie.</p>
+        </div>
+        <div class="cred-card" data-animate>
+          <div class="cred-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3>First mover IA conduite</h3>
+          <p>Personne n'a encore construit un vrai copilote IA safety-first. OrniDrive est le premier à transformer ces données en coaching comportemental en temps réel, pour tous les conducteurs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       10 — FINAL CTA
+  ══════════════════════════════════════ -->
+  <section id="cta" class="final-cta">
+    <div class="container">
+      <div class="cta-inner" data-animate>
+        <p class="eyebrow eyebrow--light">OrniDrive · Par Ornikar</p>
+        <h2 class="cta-title">
+          Conduire n'a jamais été<br />aussi risqué.<br />
+          <em class="cta-accent">Être protégé n'a jamais<br />été aussi intelligent.</em>
+        </h2>
+        <p class="cta-subtitle">Rejoignez les premiers conducteurs OrniDrive. Disponible gratuitement sur iOS et Android.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-lightning btn-large">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.42c1.32.07 2.22.74 3 .8 1.13-.2 2.22-.89 3.44-.76 1.46.17 2.56.74 3.28 1.9-3.02 1.8-2.3 5.74.43 6.97-.53 1.26-1.16 2.52-2.15 3.95zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            App Store
+          </a>
+          <a href="#" class="btn btn-lightning btn-large">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76a2 2 0 0 0 2.76-.72l8.43-14.62-2.78-2.78L3.18 23.76zm17.29-12.2L17.34 9.8l-1.55 2.69 3.13 3.13 1.55-2.06zM2.5.5L13.9 11.9 16.5 7.3 3.56.04A2 2 0 0 0 2.5.5zM13.9 12.1L2.5 23.5a2 2 0 0 0 1.06.46l13-7.5-2.66-4.36z"/></svg>
+            Google Play
+          </a>
+          <a href="#" class="btn btn-outline-white btn-large">Rejoindre la waitlist</a>
+        </div>
+        <p class="cta-legal">Gratuit · Sans engagement · Privacy by design · Données jamais revendues</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="logo-orni">Orni</span><span class="logo-drive-light">Drive</span>
+          </a>
+          <p>Un produit <a href="https://www.ornikar.com" target="_blank">Ornikar</a></p>
+        </div>
+        <div class="footer-nav">
+          <div class="footer-col">
+            <div class="footer-col-title">Produit</div>
+            <a href="#pillar-guardian">Sécurité familiale</a>
+            <a href="#pillar-coach">Coach de conduite</a>
+            <a href="#pillar-carhub">Gestion véhicule</a>
+            <a href="#ai-engine">Technologie IA</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Ornikar</div>
+            <a href="https://www.ornikar.com" target="_blank">ornikar.com →</a>
+            <a href="#">Auto-école en ligne</a>
+            <a href="#">Assurance auto</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Légal</div>
+            <a href="#">Confidentialité</a>
+            <a href="#">CGU</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ornikar. Tous droits réservés. OrniDrive est un concept produit.</p>
+        <div class="footer-stores">
+          <a href="#" class="footer-store">App Store</a>
+          <a href="#" class="footer-store">Google Play</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('is-visible'); });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+
+    // Navbar shadow on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('navbar--scrolled', window.scrollY > 16);
+    }, { passive: true });
+  </script>
+</body>
+</html>
